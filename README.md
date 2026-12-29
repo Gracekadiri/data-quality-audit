@@ -1,4 +1,4 @@
-# Data Quality Audit 
+# Retail Data Quality Audit
 
 A SQL audit of just over a million retail transactions that scores the data against seven rules, shows what each problem is worth in sales value, and traces the main problems back to their cause.
 
