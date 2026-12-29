@@ -94,6 +94,7 @@ Value is quantity × price of the failing rows, ignoring the sign. Total value a
 ## Dashboard Preview
 
 ![Data Quality Scorecard](images/scorecard.png)
+[View Scorecard](https://app.powerbi.com/view?r=eyJrIjoiZmM4NjZiMGItODg0OC00YWM3LTlkMjYtOTczMzAyYWIzMDQ3IiwidCI6IjE0MGFiMzg5LWIxNGItNDE1My1iOWFiLTNiMzMzYjdhNzhiMyJ9)
 
 ## Files in this Repository
 
